@@ -249,6 +249,8 @@ This list is solely a compilation of apps that adopt the Material You design gui
 
 ## 🆕 Newly Added Apps!
 *Last **30 apps** that were recently added to list!*
+- `MD3E` [Expressive Clock](https://play.google.com/store/apps/details?id=app.expressiveclock) <sup> `FOSS` </sup>
+- `MD3E` [Lampcord](https://github.com/l6t9/Lampcord) <sup>`FOSS`</sup>
 - `MDY` [WizeFiles](https://github.com/wizdom13/WizeFiles-Beta)
 - `MDY` [Ultimatum](https://github.com/gonzazoid/Ultimatum) <sup>`FOSS`</sup>
 - `MDY` [Deliveries](https://github.com/itsvic-dev/deliveries) <sup>`FOSS`</sup>
@@ -317,7 +319,7 @@ This list is solely a compilation of apps that adopt the Material You design gui
 - `MD` [Pachli](https://github.com/pachli/pachli-android) <sup>`FOSS`</sup>
 
 #### 🎮 **Discord**
-- `MD3E` [LampCord](https://github.com/l6t9/Lampcord) <sup>`FOSS`</sup>
+- `MD3E` [Lampcord](https://github.com/l6t9/Lampcord) <sup>`FOSS`</sup>
 - `MDY` [OpenCord](https://github.com/MateriiApps/OpenCord) <sup>`FOSS`</sup> <sup>`🪦`</sup>
 - `MD` [Vendroid](https://github.com/Vencord/Android) <sup>`FOSS`</sup> <sup>`🪦`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/CapnKitten/Material-Discord)</sup>
 - `MY` [Aliucord](https://github.com/Aliucord/Aliucord) <sup>`FOSS`</sup> <sup>`⚠️ Setup:` [`#1`](https://github.com/LampDelivery/Materii) [`#2`](
@@ -1035,7 +1037,8 @@ https://github.com/twixxty/Aliyoucord) [`#3`](https://github.com/vicefriedrice/M
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
 
 ---
-### ⏱️ Clocks/Timers
+### ⏱️ Clocks/Timer
+- `MD3E` [Expressive Clock](https://play.google.com/store/apps/details?id=app.expressiveclock) <sup> `FOSS` </sup>
 - `MD3E` [Tomato](https://github.com/nsh07/Tomato) <sup>`FOSS`</sup>
 - `MD3E` [Cofi](https://github.com/rozPierog/Cofi) <sup>`FOSS`</sup>
 - `MD3E` [Reef](https://github.com/aload0/Reef) <sup>`FOSS`</sup>
