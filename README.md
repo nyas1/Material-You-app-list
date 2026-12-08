@@ -1683,6 +1683,7 @@ https://github.com/twixxty/Aliyoucord) [`#3`](https://github.com/vicefriedrice/M
 ---
 ### 📟 Emulators
 - `MDY` [Lemuroid](https://github.com/Swordfish90/Lemuroid) <sup>`FOSS`</sup>
+	- `MDY` [AlphaLemuroid](https://github.com/BetterCallShiv/AlphaLemuroid) <sup>`FOSS`</sup> <sup>`FORK`</sup>
 - `MDY` [Rekado](https://github.com/MenosGrante/Rekado) <sup>`FOSS`</sup>
 - `MDY` [Joiplay](https://joiplay.net/)
 - `MDY` [Dolphin Emulator](https://github.com/dolphin-emu/dolphin) <sup>`FOSS`</sup>
