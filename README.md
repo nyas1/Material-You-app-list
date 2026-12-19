@@ -1135,6 +1135,7 @@ https://github.com/twixxty/Aliyoucord) [`#3`](https://github.com/vicefriedrice/M
 	- `MDY` [iyox Wormhole](https://github.com/iyox-studios/iyox-Wormhole) <sup>`FOSS`</sup>
 	- `MD` [Photon](https://github.com/abhi16180/photon) <sup>`FOSS`</sup>
 	- `MY` [Warpinator](https://github.com/slowscript/warpinator-android) <sup>`FOSS`</sup>
+	- `MDY` [Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share)
 
 <sub>[📜Table Of Contents](#-table-of-contents)</sub>
 
